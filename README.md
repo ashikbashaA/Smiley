@@ -22,11 +22,83 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+smile.html
 
+<html>
+    <head>
+        <title>SMILEYIMAGE</title>
+        <style>
+            canvas
+            {
+                border: 12px white solid;
+                background-color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <canvas id="graph" height="550" width="850"></canvas>
+        <script>
+            var c = document.getElementById('graph');
+            var ctx = c.getContext('2d');
+            
+            ctx.font = '40px Arial';
+            ctx.fillStyle='white';
+            ctx.fillText('ASHIK BASHA A[26018692]', 180, 510);
+
+
+            ctx.beginPath();
+            ctx.arc(400,250,160,0,2*Math.PI);
+            ctx.fillStyle='orange';
+            ctx.strokeStyle='beige';
+            ctx.lineWidth=6;
+            ctx.stroke();
+            ctx.fill();
+            
+            
+
+           
+
+            ctx.beginPath();
+            ctx.arc(460,210,20,0,2*Math.PI);
+            ctx.fillStyle='black';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=3;
+            ctx.stroke();
+            ctx.fill();
+            
+            
+            ctx.beginPath();
+            ctx.arc(340,210,20,0,2*Math.PI);
+            ctx.fillStyle='black';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=3;
+            ctx.stroke();
+            ctx.fill();
+
+            
+
+            ctx.beginPath();
+            ctx.arc(400,320,46,0,Math.PI);
+            ctx.fillStyle='red';
+            ctx.strokeStyle='black';
+            ctx.lineWidth=6;
+            ctx.fill();
+            ctx.stroke();
+
+            
+           
+          
+           
+        </script>
+    </body>
+</html>
+
+```
 
 
 ## OUTPUT
-
+![alt text](<Screenshot 2026-12-13 191703.png>)
 
 
 ## RESULT
